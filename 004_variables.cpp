@@ -11,6 +11,7 @@ int main()
     cout << "Enter your age: ";
     cin >> yourAge;
     cout << "Your age is: " << yourAge << endl;
+
     cout << "My age is: " << myAge << endl;
 
     return 0;
