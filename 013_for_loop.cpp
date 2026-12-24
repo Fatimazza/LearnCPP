@@ -53,6 +53,18 @@ int main()
     }
     cout << endl;
 
+    total = 0;
+    for (int i = 1; i <= 4; i++)
+    {
+        // 1 * 2 = 2
+        // 2 * 2 = 4
+        // 3 * 2 = 6
+        // 4 * 2 = 8
+        // Total = 2 + 4 + 6 + 8 = 20
+        total += i * 2;
+    }
+    cout << total << endl;
+
     // For Loop - With If
 
     cout << "For Loop - With If" << endl;
