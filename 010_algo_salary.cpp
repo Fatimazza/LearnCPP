@@ -6,7 +6,7 @@ using namespace std;
 int main()
 {
     string name;
-    float baseSalary, allowance, tax, netSalary;
+    double baseSalary, allowance, tax, netSalary;
 
     cout << "Masukkan Nama: ";
     getline(cin, name);
