@@ -34,4 +34,22 @@ int main()
         cout << i << " ";
     }
     cout << endl;
+
+    // For Loop - Total
+
+    cout << "For Loop - Total" << endl;
+
+    int total = 0;
+    for (int i = 1; i <= 5; i++)
+    {
+        total += i;
+    }
+    cout << total << endl;
+
+    total = 0;
+    for (int i = 1; i <= 5; i++)
+    {
+        cout << (total += i) << " ";
+    }
+    cout << endl;
 }
