@@ -19,11 +19,26 @@ int main()
     if (score < 0 || score > 100)
     {
         cout << "Score " << score << " is out of range" << endl;
-        return 1;
+        return 1; // exit, with error out of range
     }
     else
     {
         cout << "Score is " << score << ", VALID!" << endl;
+    }
+
+    // Multi-way case, if-else if-else
+
+    if (score >= 85)
+    {
+        cout << "Anda LULUS BANGET" << endl;
+    }
+    else if (score >= 65)
+    {
+        cout << "Anda Lulus AJA" << endl;
+    }
+    else
+    {
+        cout << "Anda BELUM Lulus" << endl;
     }
 
     return 0;
