@@ -44,5 +44,29 @@ int main()
     }
     cout << endl;
 
+    // Nested For Loop - Basic with same Numbers
+
+    cout << "For Loop - Basic with same Numbers" << endl;
+
+    for (int i = 1; i <= 3; i++)
+    {
+        for (int j = 1; j <= 3; j++)
+        {
+            cout << i << " ";
+        }
+        cout << endl;
+    }
+    cout << endl;
+
+    for (int i = 1; i <= 3; i++)
+    {
+        for (int j = 1; j <= 3; j++)
+        {
+            cout << j << " ";
+        }
+        cout << endl;
+    }
+    cout << endl;
+
     return 0;
 }
